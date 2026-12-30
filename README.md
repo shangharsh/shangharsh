@@ -1,5 +1,5 @@
 # 💫 About Me:
-Previously worked at Heartsun Technology Pvt. Ltd as Software Developer.<br>Completed Bachelor of Computer Application in 2022.<br>I started my career as a Front-end Intern at OneHorn Solutions.
+Currently pursuing a Master of Computer Applications (MCA) at the International Center for Academics(ICA). Previously worked at Heartsun Technology Pvt. Ltd. as a Software Developer.<br>Completed a Bachelor of Computer Applications(BCA) in 2022 at Oxford College of Engineering and Management.<br>I started my career as a Front-end Intern at OneHorn Solutions.
 
 
 ## 🌐 Socials:
